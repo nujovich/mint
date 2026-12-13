@@ -397,7 +397,7 @@ Mint talks to an LLM for audit, resolve, and export. By default it uses Anthropi
 
 | Value                 | Description                                                                                                           |
 | --------------------- | --------------------------------------------------------------------------------------------------------------------- |
-| `anthropic` (default) | Anthropic Claude API. Default model `claude-sonnet-4-20250514`.                                                       |
+| `anthropic` (default) | Anthropic Claude API. Default model `claude-opus-4-7`.                                                                |
 | `ollama`              | Local Ollama server. No API key required. Defaults to `http://localhost:11434/api/chat`, model `gemma4`.              |
 | `openrouter`          | OpenRouter API. Default model `deepseek/deepseek-v4-flash`, endpoint `https://openrouter.ai/api/v1/chat/completions`. |
 
@@ -740,7 +740,7 @@ and any other DTCG-aware tool — zero vendor-specific code.
 - [Next.js 15](https://nextjs.org/) — App Router, API routes
 - [React 18](https://react.dev/) — Client components
 - [TypeScript](https://www.typescriptlang.org/)
-- [Claude API](https://docs.anthropic.com/) — `claude-sonnet-4-20250514` for audit, resolve, and export generation by default; [Ollama](https://ollama.com/) and [OpenRouter](https://openrouter.ai/) are also supported as alternatives via `--provider ollama` or `--provider openrouter`
+- [Claude API](https://docs.anthropic.com/) — `claude-opus-4-7` for audit, resolve, and export generation by default; [Ollama](https://ollama.com/) and [OpenRouter](https://openrouter.ai/) are also supported as alternatives via `--provider ollama` or `--provider openrouter`
 
 ## Getting started
 

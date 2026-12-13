@@ -7,7 +7,7 @@
     "status": 200,
     "ok": true,
     "body": {
-      "model": "claude-sonnet-4-20250514",
+      "model": "claude-opus-4-7",
       "id": "msg_01TQwDvwRr9A8tM3jebAYESH",
       "type": "message",
       "role": "assistant",
